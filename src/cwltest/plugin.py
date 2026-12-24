@@ -288,7 +288,7 @@ class CWLYamlFile(pytest.File):
             yield item
 
 
-__OPTIONS: list[tuple[str, dict[str, Any]]] = [
+__OPTIONS: tuple[tuple[str, dict[str, Any]], ...] = (
     (
         "--cwl-runner",
         {
@@ -353,7 +353,7 @@ __OPTIONS: list[tuple[str, dict[str, Any]]] = [
             "default": os.getcwd(),
         },
     ),
-]
+)
 
 
 def pytest_addoption(parser: pytest.Parser) -> None:
