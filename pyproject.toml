@@ -61,7 +61,7 @@ lint = [
   "black~=26.1",
 ]
 mypy = [
-  "mypy==2.4.1",
+  "mypy==2.5.0",
   "types-setuptools",
   "types-PyYAML",
   "cwltool",
